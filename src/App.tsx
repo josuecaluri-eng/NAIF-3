@@ -393,7 +393,6 @@ export default function App() {
               style={{
                 fontSize: 32,
                 marginBottom: 8,
-                fontFamily: FONT,
                 fontWeight: 800,
                 margin: 0,
 
